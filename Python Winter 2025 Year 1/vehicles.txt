@@ -1,0 +1,12 @@
+1,Toyota Supra,85.0,True,images/supra.png
+2,Nissan GT-R,100.0,True,images/gtr.png
+3,Chevrolet Corvette,95.0,True,images/corvette.png
+4,Ford Mustang,80.0,False,images/mustang.png
+5,Dodge Challenger,75.0,True,images/challenger.png
+6,Porsche 911,120.0,False,images/911.png
+7,BMW M4,90.0,False,images/m4.png
+8,Audi R8,140.0,False,images/r8.png
+9,Lamborghini Huracán,200.0,True,images/huracan.png
+10,Ferrari 488,250.0,True,images/488.png
+11,Toyota Camry,50.0,True,images/camry.png
+12,Honda Civic,45.0,True,images/civic.png

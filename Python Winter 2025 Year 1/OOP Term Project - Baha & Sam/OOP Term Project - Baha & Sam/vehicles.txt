@@ -1,0 +1,14 @@
+1,Toyota Supra,85.0,True,images/supra.png,Car
+2,Nissan GT-R,100.0,True,images/gtr.png,Car
+3,Chevrolet Corvette,95.0,True,images/corvette.png,Car
+4,Ford Mustang,80.0,False,images/mustang.png,Car
+5,Dodge Challenger,75.0,False,images/challenger.png,Car
+6,Porsche 911,120.0,True,images/911.png,Car
+7,BMW M4,90.0,True,images/m4.png,Car
+8,Audi R8,140.0,False,images/r8.png,Car
+9,Lamborghini Huracán,200.0,False,images/huracan.png,Car
+10,Ferrari 488,250.0,False,images/488.png,Car
+11,Toyota Camry,50.0,True,images/camry.png,Car
+12,Honda Civic,45.0,True,images/civic.png,Car
+13,Pegassi Zentorno,250.0,True,images/zentorno.png,Car
+14,Pegassi Opressor,525.0,True,images/oppressor.png,Car

@@ -1,0 +1,1 @@
+{'activate_shadow': True, 'spawn_subprocess': False}
